@@ -1,7 +1,7 @@
 Download and extract Maxon EPOS library for Linux. At the time of writing this guide, the latest version is 6.1.1.0:
 
 ```console
-user@pc:~$ wget http://www.maxonmotor.com/medias/sys_master/root/8823917543454/EPOS-Linux-Library-En.zip
+user@pc:~$ wget http://www.maxonmotor.com/medias/sys_master/root/8824133877790/EPOS-Linux-Library-En.zip
 user@pc:~$ unzip EPOS-Linux-Library-En.zip
 ```
 
